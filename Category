@@ -1,0 +1,1 @@
+    async def get_category_by_name(session: AsyncSession, user_id: int, name: str) - 
